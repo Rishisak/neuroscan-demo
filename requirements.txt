@@ -1,0 +1,8 @@
+flask
+numpy
+tensorflow        # For the AI Model
+googlemaps        # For finding doctors
+Pillow            # Image processing
+requests
+Flask==3.0.0
+googlemaps==4.10.0
